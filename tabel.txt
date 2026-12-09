@@ -1,0 +1,29 @@
+1. Design (Problema 1)
+Problema: .content statea mereu pe rand, figure avea 320px fix, iar main nu avea padding pe mobil.
+Solutie: Am pus flex-direction: column pe mobil, padding la main si @media (min-width: 768px) pentru desktop.
+Rezultat: Nu mai apare scroll orizontal pe telefon si pe desktop arata pe doua coloane.
+
+2. Design (Problema 2)
+Problema: h1 era 48px fix, textul era prea lat si linkurile goldenrod pe brown se vedeau slab.
+Solutie: Am pus rem la fonturi, max-width: 70ch la paragrafe si culoare mai deschisa (#fff3b0) in footer.
+Rezultat: Textul se citeste mai usor si contrastul din footer e mai bun.
+
+3. Imagini / Resurse 1
+Problema: Imaginile aveau alt="404".
+Solutie: Am schimbat alt cu descrieri normale pentru fiecare poza.
+Rezultat: Daca nu se incarca poza, apare un text clar.
+
+4. Imagini / Resurse 2
+Problema: Pozele din figure se incarcau din start si nu aveau reguli fluide.
+Solutie: Am pus loading="lazy" si max-width: 100%; height: auto in CSS.
+Rezultat: Se incarca doar cand ajungi la ele si se redimensioneaza pe orice ecran.
+
+5. Cod HTML / CSS 2
+Problema: In link.css era clasa nefolosita .logo-link, lipsea box-sizing: border-box si nu era Mobile-First.
+Solutie: Am sters .logo-link, am pus box-sizing: border-box, variabile :root si media query la final.
+Rezultat: CSS mai curat si mai usor de inteles.
+
+6. Navigare
+Problema: Linkurile din nav nu aveau flex-wrap si nici stil pentru .active, iar in index.html "Back to home" ducea la Care.html.
+Solutie: Am adaugat flex-wrap, padding mai mare, stil pentru .active/:hover si am corectat linkul spre index.html.
+Rezultat: Meniul se apasa usor pe mobil, se vede pagina activa si linkul din footer merge corect.
